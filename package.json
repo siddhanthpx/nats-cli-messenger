@@ -1,0 +1,36 @@
+{
+  "name": "nats-cli-messenger",
+  "version": "1.0.0",
+  "description": "A CLI messaging application built with Node.js, TypeScript, and NATS",
+  "main": "dist/index.js",
+  "bin": {
+    "nats-messenger": "./dist/src/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc && node dist/src/index.js",
+    "start": "node dist/src/index.js",
+    "watch": "tsc -w"
+  },
+  "keywords": [
+    "nats",
+    "cli",
+    "messaging",
+    "typescript",
+    "node"
+  ],
+  "author": "Developer",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/figlet": "^1.7.0",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^12.0.0",
+    "figlet": "^1.7.0",
+    "nats": "^2.29.3",
+    "openai": "^5.12.1"
+  }
+}
